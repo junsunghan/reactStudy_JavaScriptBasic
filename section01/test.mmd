@@ -1,0 +1,18 @@
+```mermaid
+gitGraph
+    commit id: "Base"
+    branch feature-A
+    branch feature-B
+    checkout feature-A
+    commit id: "A-1 작업"
+    checkout feature-B
+    commit id: "B-1 작업"
+    checkout feature-A
+    commit id: "A-2 완료"
+    checkout main
+    merge feature-A id: "A 기능 반영"
+    checkout feature-B
+    commit id: "B-2 추가수정"
+    checkout main
+    merge feature-B id: "B 기능 반영"
+```
